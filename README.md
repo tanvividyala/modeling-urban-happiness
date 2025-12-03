@@ -1,2 +1,2 @@
-# modeling-urban-happiness
-Modeling Urban Happiness 
+# Modeling Urban Happiness
+COGS 109 Final Project 
