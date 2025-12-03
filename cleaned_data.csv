@@ -1,0 +1,187 @@
+,City,Decibel_Level,Green_Space_Area,Air_Quality_Index,Happiness_Score,Cost_of_Living_Index,Healthcare_Index,Traffic_Density_Low,Traffic_Density_Medium,Traffic_Density_Very High
+0,New York,70,35,40,6.5,100,80,False,False,False
+1,Los Angeles,65,40,50,6.8,90,75,False,True,False
+2,Chicago,60,30,55,7.0,85,70,False,True,False
+3,London,55,50,60,7.2,110,85,False,False,False
+4,Paris,60,45,65,6.9,95,80,False,False,False
+5,Berlin,50,55,35,7.5,80,85,True,False,False
+6,Tokyo,65,30,70,6.0,120,90,False,False,False
+7,Seoul,70,25,75,5.8,105,75,False,False,False
+8,Mumbai,80,15,80,4.5,70,60,False,False,True
+9,Sydney,55,60,30,7.8,115,88,True,False,False
+10,Istanbul,75,45,85,6.8,75,70,False,False,False
+11,Rio de Janeiro,65,50,55,6.5,80,75,False,True,False
+12,Toronto,60,55,40,7.1,95,85,False,True,False
+13,Mexico City,70,35,90,5.2,65,60,False,False,True
+14,Cape Town,55,60,45,7.6,70,80,True,False,False
+15,Bangkok,80,25,110,4.0,50,55,False,False,False
+16,Buenos Aires,65,40,60,6.1,60,75,False,False,False
+17,Amsterdam,50,75,50,7.9,105,90,True,False,False
+18,Cairo,75,20,115,3.5,55,65,False,False,True
+19,Moscow,60,30,80,5.8,70,80,False,False,False
+20,Singapore,65,45,60,7.0,125,95,False,False,False
+21,Dubai,70,35,120,6.0,110,85,False,True,False
+22,Hong Kong,75,25,100,5.5,130,90,False,False,False
+23,Barcelona,60,65,35,7.7,90,85,False,True,False
+24,Lisbon,55,70,40,7.8,75,82,True,False,False
+25,Melbourne,55,60,45,7.9,115,90,True,False,False
+26,Auckland,50,80,35,8.1,100,95,True,False,False
+27,Rome,60,40,70,6.7,85,80,False,False,False
+28,Athens,65,45,75,6.2,70,75,False,True,False
+29,Vienna,55,70,30,8.2,95,95,True,False,False
+30,Dublin,60,55,40,7.0,105,85,False,True,False
+31,Copenhagen,50,75,35,8.3,110,98,True,False,False
+32,Stockholm,55,80,30,8.0,100,97,True,False,False
+33,Oslo,50,85,25,8.5,115,99,True,False,False
+34,Helsinki,55,90,20,8.4,90,95,True,False,False
+35,Prague,60,50,65,7.3,80,85,False,True,False
+36,Budapest,65,45,70,6.8,75,80,False,True,False
+37,Warsaw,60,40,75,6.7,70,82,False,True,False
+38,Sofia,70,35,80,6.0,60,75,False,False,False
+39,Belgrade,75,30,85,5.5,55,70,False,False,False
+40,São Paulo,70,40,95,5.0,65,75,False,False,False
+41,Lima,75,25,100,4.2,55,60,False,False,True
+42,Santiago,65,35,105,5.5,70,70,False,False,False
+43,Bogota,70,30,110,5.0,60,65,False,False,False
+44,Caracas,75,20,115,3.0,50,55,False,False,True
+45,Quito,65,25,120,4.5,55,60,False,False,False
+46,Panama City,70,30,125,5.8,60,65,False,True,False
+47,Kingston,75,25,130,5.5,65,70,False,False,False
+48,Havana,65,35,135,6.0,50,60,False,True,False
+49,Santo Domingo,70,30,140,5.5,55,65,False,False,False
+50,San Juan,75,25,145,6.0,70,70,False,False,False
+51,Manila,80,20,150,4.5,45,55,False,False,True
+52,Jakarta,80,15,155,4.0,40,50,False,False,True
+53,Kuala Lumpur,75,25,160,5.2,55,60,False,False,False
+54,Taipei,70,30,165,5.8,75,70,False,False,False
+55,Shanghai,75,20,170,5.0,80,75,False,False,True
+56,Beijing,80,15,175,4.5,85,70,False,False,True
+57,New Delhi,85,10,180,3.5,60,55,False,False,True
+58,Tehran,80,15,185,3.0,45,50,False,False,True
+59,Karachi,85,10,190,3.0,40,45,False,False,True
+60,Dhaka,90,5,195,2.5,35,40,False,False,True
+61,Colombo,75,25,200,5.5,45,60,False,False,False
+62,Islamabad,80,20,205,3.5,40,55,False,False,True
+63,Kathmandu,75,25,210,4.5,35,50,False,False,False
+64,Yangon,80,20,215,3.5,30,45,False,False,True
+65,Hanoi,85,15,220,3.0,35,40,False,False,True
+66,Phnom Penh,80,10,225,2.5,30,35,False,False,True
+67,Vientiane,75,15,230,4.0,25,40,False,False,False
+68,Bangalore,85,10,235,3.5,45,55,False,False,True
+69,Ho Chi Minh City,90,5,240,2.8,40,50,False,False,True
+70,Jakarta,85,10,245,3.0,35,45,False,False,True
+71,Perth,60,60,50,7.7,110,89,True,False,False
+72,Adelaide,55,65,45,7.8,105,90,True,False,False
+73,Brisbane,60,70,40,7.9,100,91,True,False,False
+74,Canberra,55,75,35,8.0,95,92,True,False,False
+75,Wellington,50,80,30,8.1,90,93,True,False,False
+76,Christchurch,55,85,25,8.2,85,94,True,False,False
+77,Dunedin,50,90,20,8.3,80,95,True,False,False
+78,Queenstown,55,95,15,8.4,75,96,True,False,False
+79,Nelson,50,100,10,8.5,70,97,True,False,False
+80,Napier,55,105,5,8.6,65,98,True,False,False
+81,Hamilton,60,110,35,8.2,60,95,False,True,False
+82,Tauranga,55,115,30,8.3,55,96,True,False,False
+83,Rotorua,50,120,25,8.4,50,97,True,False,False
+84,Palmerston North,55,125,20,8.5,45,98,True,False,False
+85,New Plymouth,60,130,35,8.1,40,95,False,True,False
+86,Lower Hutt,55,135,30,8.2,35,96,True,False,False
+87,Napier,50,140,25,8.3,30,97,True,False,False
+88,Gisborne,55,145,20,8.4,25,98,True,False,False
+89,Kawerau,60,150,35,8.0,20,95,False,True,False
+90,Putaruru,55,155,30,8.1,25,96,True,False,False
+91,Taupo,50,160,25,8.2,20,97,True,False,False
+92,Tokoroa,55,165,20,8.3,25,98,True,False,False
+93,Te Kuiti,60,170,35,7.9,20,95,False,True,False
+94,Otorohanga,55,175,30,8.0,25,96,True,False,False
+95,Te Awamutu,50,180,25,8.1,20,97,True,False,False
+96,Cambridge,55,185,20,7.8,25,98,True,False,False
+97,Matamata,60,190,35,7.6,20,95,False,True,False
+98,Te Aroha,55,195,30,7.7,25,96,True,False,False
+99,Paeroa,50,200,25,7.8,20,97,True,False,False
+100,Waihi,55,205,20,7.5,25,98,True,False,False
+101,Whangamata,60,210,35,7.3,20,95,False,True,False
+102,Tairua,55,215,30,7.4,25,96,True,False,False
+103,Whitianga,50,220,25,7.5,20,97,True,False,False
+104,Coromandel,55,225,20,7.2,25,98,True,False,False
+105,Whangaparaoa,60,230,35,7.0,20,95,False,True,False
+106,Orewa,55,235,30,7.1,25,96,True,False,False
+107,Warkworth,50,240,25,6.8,20,97,True,False,False
+108,Matakana,55,245,20,6.5,25,98,True,False,False
+109,Leigh,60,250,35,6.2,20,95,False,True,False
+110,Wellsford,55,255,30,6.0,25,96,True,False,False
+111,Mangawhai,50,260,25,5.8,20,97,True,False,False
+112,Te Hana,55,265,20,5.5,25,98,True,False,False
+113,Waipu,60,270,35,5.2,20,95,False,True,False
+114,Ruakaka,55,275,30,5.0,25,96,True,False,False
+115,Whangarei,50,280,25,4.8,20,97,True,False,False
+116,Dargaville,55,285,20,4.5,25,98,True,False,False
+117,Kaitaia,60,290,35,4.2,20,95,False,True,False
+118,Kaikohe,55,295,30,4.0,25,96,True,False,False
+119,Kerikeri,50,300,25,3.8,20,97,True,False,False
+120,Paihia,55,305,20,3.5,25,98,True,False,False
+121,Russell,60,310,35,3.2,20,95,False,True,False
+122,Opua,55,315,30,3.0,25,96,True,False,False
+123,Kohukohu,50,320,25,2.8,20,97,True,False,False
+124,Horeke,55,325,20,2.5,25,98,True,False,False
+125,Rawene,60,330,35,2.2,20,95,False,True,False
+126,Omapere,55,335,30,2.0,25,96,True,False,False
+127,Opononi,50,340,25,1.8,20,97,True,False,False
+128,Waimamaku,55,345,20,1.5,25,98,True,False,False
+129,Waipoua,60,350,35,1.2,20,95,False,True,False
+130,Aranga,55,355,30,1.0,25,96,True,False,False
+131,Matapouri,50,360,25,0.8,20,97,True,False,False
+132,Tutukaka,55,365,20,0.5,25,98,True,False,False
+133,Whananaki,60,370,35,0.2,20,95,False,True,False
+134,Whangaruru,55,375,30,0.0,25,96,True,False,False
+135,Auckland,55,80,40,8.4,110,97,True,False,False
+136,Berlin,50,60,45,7.9,80,93,True,False,False
+137,Cairo,75,15,110,4.1,55,69,False,False,True
+138,Denver,60,40,50,7.5,95,89,False,True,False
+139,Edinburgh,55,65,55,7.8,85,92,True,False,False
+140,Frankfurt,60,50,60,7.3,90,95,False,True,False
+141,Geneva,55,70,35,8.1,120,100,True,False,False
+142,Helsinki,60,80,30,8.5,95,99,True,False,False
+143,Istanbul,70,35,80,6.5,75,80,False,False,False
+144,Jakarta,85,10,150,4.2,40,60,False,False,True
+145,Kuala Lumpur,75,25,160,5.5,55,70,False,False,False
+146,Lisbon,60,65,40,7.7,70,87,True,False,False
+147,Mumbai,80,10,180,4.6,60,63,False,False,True
+148,New York,70,30,40,6.8,100,85,False,False,False
+149,Oslo,55,75,25,8.7,115,102,True,False,False
+150,Paris,60,40,65,7.0,105,81,False,False,False
+151,Quebec City,55,50,50,7.5,80,90,True,False,False
+152,Rome,65,35,70,6.8,95,77,False,False,False
+153,Sydney,60,45,30,8.3,110,94,True,False,False
+154,Tokyo,70,20,70,6.2,120,91,False,False,False
+155,Utrecht,55,60,35,7.8,90,95,True,False,False
+156,Vienna,60,70,30,8.6,85,96,True,False,False
+157,Warsaw,65,50,75,6.8,70,88,False,True,False
+158,Xiamen,75,30,80,5.4,60,75,False,False,False
+159,Yerevan,60,40,85,5.8,50,68,False,True,False
+160,Zurich,55,80,40,8.2,130,104,True,False,False
+161,Adelaide,60,65,45,7.9,105,89,True,False,False
+162,Boston,65,40,50,7.1,110,92,False,False,False
+163,Cape Town,55,60,55,7.6,70,80,True,False,False
+164,Dublin,60,55,40,7.3,105,90,False,True,False
+165,Florence,65,35,65,7.0,100,78,False,False,False
+166,Gothenburg,60,70,30,8.0,85,97,True,False,False
+167,Hanoi,85,15,220,3.9,35,43,False,False,True
+168,Innsbruck,55,75,40,7.9,90,98,True,False,False
+169,Johannesburg,70,20,60,6.7,55,70,False,False,False
+170,Kingston,75,25,130,5.6,65,71,False,False,False
+171,Lyon,60,45,65,7.1,80,82,False,False,False
+172,Madrid,65,40,70,7.0,85,77,False,False,False
+173,Nairobi,70,35,95,5.0,50,65,False,False,False
+174,Ottawa,60,50,40,7.5,90,91,False,True,False
+175,Perth,55,60,50,7.8,110,90,True,False,False
+176,Quito,70,25,120,4.7,55,61,False,False,False
+177,Rio de Janeiro,65,50,55,6.6,80,74,False,True,False
+178,San Francisco,60,35,40,7.4,130,93,False,False,False
+179,Tallinn,55,70,30,7.9,70,94,True,False,False
+180,Ulaanbaatar,70,20,100,5.5,45,72,False,False,False
+181,Vancouver,60,55,35,7.6,110,90,False,True,False
+182,Wellington,55,80,30,8.4,90,94,True,False,False
+183,Xalapa,65,30,90,5.2,55,70,False,False,False
+184,Yellowknife,60,55,40,7.3,100,88,True,False,False
+185,Zagreb,65,40,75,6.9,65,80,False,True,False
